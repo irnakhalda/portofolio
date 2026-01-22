@@ -3,38 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Futuristic Professional</title>
+    <title>Irna | Informatika</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap');
-        body { font-family: 'Inter', sans-serif; background-color: #050505; }
-        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#F5F2ED',
+                        darkBrown: '#4A3728',
+                        accentBrown: '#BC6C25',
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body class="text-gray-200 overflow-x-hidden">
-    <div class="fixed inset-0 -z-10">
-        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-600/10 blur-[120px] rounded-full"></div>
-        <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-purple-600/10 blur-[120px] rounded-full"></div>
-    </div>
+<body class="overflow-x-hidden">
 
-    <nav class="fixed top-0 w-full z-50 glass py-4">
-        <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
-            <h1 class="font-bold tracking-widest text-xl">DEV<span class="text-blue-500">PORT</span></h1>
-            <div class="hidden md:flex gap-8 text-sm uppercase tracking-wider">
-                <a href="#hero" class="hover:text-blue-400 transition">Home</a>
-                <a href="#about" class="hover:text-blue-400 transition">About</a>
-                <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
-                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+    <div class="bg-grid-animate"></div>
+
+    <header class="fixed top-0 w-full z-50 glass border-b border-darkBrown/5">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            
+            <div class="flex items-center gap-3">
+                <img src="img/irna 2.jpg" aIrna" class="w-11 h-11 rounded-full object-cover border border-accentBrown/30">
+                <div class="flex flex-col">
+                    <span class="text-darkBrown font-bold tracking-tight leading-none">Irna Khalda</span>
+                    <span class="text-[10px] text-accentBrown uppercase tracking-widest font-semibold">Informatika / Dev</span>
+                </div>
+            </div>
+
+            <nav class="hidden md:flex gap-8">
+                <a href="#hero" class="text-[10px] uppercase tracking-[0.2em] font-bold hover:text-accentBrown transition">Home</a>
+                <a href="#about" class="text-[10px] uppercase tracking-[0.2em] font-bold hover:text-accentBrown transition">About</a>
+                <a href="#projects" class="text-[10px] uppercase tracking-[0.2em] font-bold hover:text-accentBrown transition">Projects</a>
+                <a href="#contact" class="text-[10px] uppercase tracking-[0.2em] font-bold hover:text-accentBrown transition">Contact</a>
+            </nav>
+
+            <div class="flex gap-4 text-darkBrown/70">
+                <a href="#" class="hover:text-accentBrown hover:-translate-y-1 transition transform"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-accentBrown hover:-translate-y-1 transition transform"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="hover:text-accentBrown hover:-translate-y-1 transition transform"><i class="fab fa-youtube"></i></a>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <div id="content">
+    <main id="app" class="pt-24 min-h-screen">
         <section id="hero-placeholder"></section>
         <section id="about-placeholder"></section>
         <section id="projects-placeholder"></section>
         <section id="contact-placeholder"></section>
-    </div>
+    </main>
 
     <script src="js/main.js"></script>
 </body>
