@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Futuristic Professional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #050505; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+    </style>
+</head>
+<body class="text-gray-200 overflow-x-hidden">
+    <div class="fixed inset-0 -z-10">
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-600/10 blur-[120px] rounded-full"></div>
+        <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-purple-600/10 blur-[120px] rounded-full"></div>
+    </div>
+
+    <nav class="fixed top-0 w-full z-50 glass py-4">
+        <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+            <h1 class="font-bold tracking-widest text-xl">DEV<span class="text-blue-500">PORT</span></h1>
+            <div class="hidden md:flex gap-8 text-sm uppercase tracking-wider">
+                <a href="#hero" class="hover:text-blue-400 transition">Home</a>
+                <a href="#about" class="hover:text-blue-400 transition">About</a>
+                <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
+                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <div id="content">
+        <section id="hero-placeholder"></section>
+        <section id="about-placeholder"></section>
+        <section id="projects-placeholder"></section>
+        <section id="contact-placeholder"></section>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
